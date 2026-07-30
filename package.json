@@ -1,0 +1,8 @@
+{
+  "name": "closet-backend",
+  "private": true,
+  "workspaces": ["api", "image-processor"],
+  "engines": {
+    "node": ">=20"
+  }
+}
